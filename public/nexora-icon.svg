@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="NEXORA">
+  <defs>
+    <linearGradient id="bg" x1="72" y1="48" x2="440" y2="464" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A2038"/>
+      <stop offset="1" stop-color="#090D18"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="150" y1="120" x2="365" y2="394" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C4B5FD"/>
+      <stop offset=".48" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#6354D9"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="22" y="22" width="468" height="468" rx="92" fill="none" stroke="#A78BFA" stroke-opacity=".18" stroke-width="3"/>
+  <path d="M139 352V160h58l118 133V160h58v192h-58L197 219v133z" fill="url(#mark)"/>
+  <path d="M398 94l10 31 31 10-31 10-10 31-10-31-31-10 31-10z" fill="#67E8F9"/>
+  <circle cx="102" cy="374" r="10" fill="#67E8F9"/>
+</svg>
