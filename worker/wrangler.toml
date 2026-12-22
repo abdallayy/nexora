@@ -1,0 +1,8 @@
+name = "nexora-api"
+main = "index.ts"
+compatibility_date = "2026-12-01"
+[vars]
+ALLOWED_ORIGIN = "https://abdallayy.github.io"
+GEMINI_MODEL = "gemini-3.5-flash-lite"
+GROQ_MODEL = ""
+OPENROUTER_MODEL = ""
